@@ -6,9 +6,9 @@ Personal best demo archive for the 500 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 189 |
-| Archived PBs | 277 |
-| Latest Update | 2026-11-28 |
+| Maps | 191 |
+| Archived PBs | 279 |
+| Latest Update | 2026-12-04 |
 
 ## Structure
 

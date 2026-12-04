@@ -1,7 +1,7 @@
 {
   "category": 6,
   "categoryName": "500 FPS",
-  "updatedAt": "2026-11-28T18:00:00.561Z",
+  "updatedAt": "2026-12-04T18:00:00.616Z",
   "maps": {
     "speedrun_trol": {
       "n": 1,
@@ -501,6 +501,12 @@
       "at": "2026-07-23T13:17:52.000Z",
       "manifest": "maps/speedrun_sunnies_flat/manifest.json"
     },
+    "speedrun_nota": {
+      "n": 1,
+      "best": 17133,
+      "at": "2026-12-04T14:50:51.000Z",
+      "manifest": "maps/speedrun_nota/manifest.json"
+    },
     "speedrun_miqu": {
       "n": 2,
       "best": 14791,
@@ -812,6 +818,12 @@
       "best": 12021,
       "at": "2026-01-15T21:52:33Z",
       "manifest": "maps/speedrun_triskelion_ruins_beta2/manifest.json"
+    },
+    "speedrun_st1337": {
+      "n": 1,
+      "best": 14015,
+      "at": "2026-12-04T14:49:42.000Z",
+      "manifest": "maps/speedrun_st1337/manifest.json"
     },
     "speedrun_several": {
       "n": 2,

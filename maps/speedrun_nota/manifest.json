@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_nota",
+  "updatedAt": "2026-12-04T18:00:00.616Z",
+  "runs": [
+    {
+      "uid": "IPADV3HCR",
+      "rid": 99318,
+      "hash": "5f7a2bdfb24e75da52080f254d0d65527242da112205497fb1a8d088d411be24",
+      "t": 17133,
+      "sid": "STEAM_0:0:35544084",
+      "at": "2026-12-04T14:50:51.000Z",
+      "zip": "00017133_STEAM_0_0_35544084_20261204-145051.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_nota-20261204-#IPADV3HCR.dem",
+          "off": 67,
+          "size": 283953
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_nota-20261204-#IPADV3HCR.analysis.json",
+          "off": 284097,
+          "size": 1012918
+        },
+        {
+          "type": "replay",
+          "name": "99318.replay.xz",
+          "off": 1297060,
+          "size": 114156
+        }
+      ]
+    }
+  ]
+}
