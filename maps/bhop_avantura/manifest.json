@@ -1,0 +1,35 @@
+{
+  "map": "bhop_avantura",
+  "updatedAt": "2026-12-09T00:00:00.595Z",
+  "runs": [
+    {
+      "uid": "WHZM4CO8Q",
+      "rid": 99630,
+      "hash": "700a90264fad21d2f8d524be9b339b76b7290e562178ccb8fb2207b1b0082fde",
+      "t": 17822,
+      "sid": "STEAM_0:1:535992651",
+      "at": "2026-12-08T21:39:13.000Z",
+      "zip": "00017822_STEAM_0_1_535992651_20261208-213913.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "bhop_avantura-20261208-#WHZM4CO8Q.dem",
+          "off": 67,
+          "size": 264475
+        },
+        {
+          "type": "analysis",
+          "name": "bhop_avantura-20261208-#WHZM4CO8Q.analysis.json",
+          "off": 264619,
+          "size": 734204
+        },
+        {
+          "type": "replay",
+          "name": "99630.replay.xz",
+          "off": 998868,
+          "size": 105292
+        }
+      ]
+    }
+  ]
+}
