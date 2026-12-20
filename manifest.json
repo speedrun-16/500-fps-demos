@@ -1,7 +1,7 @@
 {
   "category": 6,
   "categoryName": "500 FPS",
-  "updatedAt": "2026-12-09T00:00:00.595Z",
+  "updatedAt": "2026-12-20T18:00:00.593Z",
   "maps": {
     "speedrun_trol": {
       "n": 1,
@@ -556,9 +556,9 @@
       "manifest": "maps/speedrun_fr33d0m_fix/manifest.json"
     },
     "bhop_avantura": {
-      "n": 1,
-      "best": 17822,
-      "at": "2026-12-08T21:39:13.000Z",
+      "n": 2,
+      "best": 15711,
+      "at": "2026-12-20T17:57:49.000Z",
       "manifest": "maps/bhop_avantura/manifest.json"
     },
     "speedrun_runners": {
