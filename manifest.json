@@ -1,7 +1,7 @@
 {
   "category": 6,
   "categoryName": "500 FPS",
-  "updatedAt": "2026-12-20T18:00:00.593Z",
+  "updatedAt": "2026-12-24T00:00:06.192Z",
   "maps": {
     "speedrun_trol": {
       "n": 1,
@@ -309,6 +309,12 @@
       "at": "2025-09-21T08:41:31Z",
       "manifest": "maps/deathrun_temple/manifest.json"
     },
+    "speedrun_vantara2": {
+      "n": 2,
+      "best": 35034,
+      "at": "2026-12-23T20:21:43.000Z",
+      "manifest": "maps/speedrun_vantara2/manifest.json"
+    },
     "speedrun_greenzzz": {
       "n": 1,
       "best": 11746,
@@ -362,6 +368,12 @@
       "best": 8163,
       "at": "2026-05-10T09:55:32Z",
       "manifest": "maps/speedrun_pool_simple/manifest.json"
+    },
+    "speedrun_620s": {
+      "n": 1,
+      "best": 14441,
+      "at": "2026-12-23T19:40:16.000Z",
+      "manifest": "maps/speedrun_620s/manifest.json"
     },
     "deathrun_dust2010": {
       "n": 1,
