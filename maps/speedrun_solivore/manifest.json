@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_solivore",
+  "updatedAt": "2026-12-26T00:00:00.190Z",
+  "runs": [
+    {
+      "uid": "WNBKSFGIF",
+      "rid": 101800,
+      "hash": "5415ca94efaaee318bf8fb5c7da9e06d112159eb09c5bc33fa0e19dc67515808",
+      "t": 39591,
+      "sid": "STEAM_0:0:35544084",
+      "at": "2026-12-25T20:16:04.000Z",
+      "zip": "00039591_STEAM_0_0_35544084_20261225-201604.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_solivore-20261225-#WNBKSFGIF.dem",
+          "off": 71,
+          "size": 522972
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_solivore-20261225-#WNBKSFGIF.analysis.json",
+          "off": 523124,
+          "size": 52524
+        },
+        {
+          "type": "replay",
+          "name": "101800.replay.xz",
+          "off": 575694,
+          "size": 187308
+        }
+      ]
+    }
+  ]
+}

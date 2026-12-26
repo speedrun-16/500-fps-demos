@@ -1,7 +1,7 @@
 {
   "category": 6,
   "categoryName": "500 FPS",
-  "updatedAt": "2026-12-24T00:00:06.192Z",
+  "updatedAt": "2026-12-26T00:00:00.190Z",
   "maps": {
     "speedrun_trol": {
       "n": 1,
@@ -746,6 +746,12 @@
       "best": 11990,
       "at": "2025-12-14T13:40:52Z",
       "manifest": "maps/deathrun_forest2_final/manifest.json"
+    },
+    "speedrun_solivore": {
+      "n": 1,
+      "best": 39591,
+      "at": "2026-12-25T20:16:04.000Z",
+      "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_lays": {
       "n": 1,
