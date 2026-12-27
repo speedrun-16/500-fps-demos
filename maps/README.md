@@ -6,9 +6,9 @@ Map-level archive directory for the 500 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 195 |
-| Archived PBs | 285 |
-| Latest Update | 2026-12-25 |
+| Maps | 197 |
+| Archived PBs | 287 |
+| Latest Update | 2026-12-26 |
 
 ## Structure
 

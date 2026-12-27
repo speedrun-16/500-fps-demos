@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_azura",
+  "updatedAt": "2026-12-27T00:00:00.626Z",
+  "runs": [
+    {
+      "uid": "M15VXHQ16",
+      "rid": 102048,
+      "hash": "29ae7e6ccc07a9e1b36e1f45ceed8e33731e9b6e03dd46d3ba3a733597e15da3",
+      "t": 30542,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-26T20:13:10.000Z",
+      "zip": "00030542_STEAM_0_1_87291981_20261226-201310.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_azura-20261226-#M15VXHQ16.dem",
+          "off": 68,
+          "size": 388118
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_azura-20261226-#M15VXHQ16.analysis.json",
+          "off": 388264,
+          "size": 40609
+        },
+        {
+          "type": "replay",
+          "name": "102048.replay.xz",
+          "off": 428919,
+          "size": 197120
+        }
+      ]
+    }
+  ]
+}

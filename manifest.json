@@ -1,7 +1,7 @@
 {
   "category": 6,
   "categoryName": "500 FPS",
-  "updatedAt": "2026-12-26T00:00:00.190Z",
+  "updatedAt": "2026-12-27T00:00:00.626Z",
   "maps": {
     "speedrun_trol": {
       "n": 1,
@@ -386,6 +386,12 @@
       "best": 6021,
       "at": "2026-03-14T22:47:42Z",
       "manifest": "maps/speedrun_opcode_mini/manifest.json"
+    },
+    "deathrun_3dust_1": {
+      "n": 1,
+      "best": 10811,
+      "at": "2026-12-26T21:00:08.000Z",
+      "manifest": "maps/deathrun_3dust_1/manifest.json"
     },
     "speedrun_record": {
       "n": 1,
@@ -896,6 +902,12 @@
       "best": 17526,
       "at": "2025-12-26T10:39:41Z",
       "manifest": "maps/speedrun_tarantula/manifest.json"
+    },
+    "speedrun_azura": {
+      "n": 1,
+      "best": 30542,
+      "at": "2026-12-26T20:13:10.000Z",
+      "manifest": "maps/speedrun_azura/manifest.json"
     },
     "speedrun_kolor_v2": {
       "n": 1,
