@@ -1,7 +1,7 @@
 {
   "category": 6,
   "categoryName": "500 FPS",
-  "updatedAt": "2026-12-27T12:00:00.366Z",
+  "updatedAt": "2026-12-27T18:00:00.233Z",
   "maps": {
     "speedrun_trol": {
       "n": 1,
@@ -1022,6 +1022,12 @@
       "best": 6120,
       "at": "2026-02-01T13:52:10Z",
       "manifest": "maps/speedrun_alcium/manifest.json"
+    },
+    "deathrun_fusion_ancient": {
+      "n": 1,
+      "best": 9081,
+      "at": "2026-12-27T12:13:39.000Z",
+      "manifest": "maps/deathrun_fusion_ancient/manifest.json"
     },
     "speedrun_euphoria2": {
       "n": 1,

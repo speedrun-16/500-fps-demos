@@ -1,0 +1,35 @@
+{
+  "map": "deathrun_fusion_ancient",
+  "updatedAt": "2026-12-27T18:00:00.233Z",
+  "runs": [
+    {
+      "uid": "NXRHLBQPM",
+      "rid": 102285,
+      "hash": "da719e919c42a80a0389aff29ebc0b2d301d2229156ee912722b5c73960984e9",
+      "t": 9081,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-27T12:13:39.000Z",
+      "zip": "00009081_STEAM_0_1_87291981_20261227-121339.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_fusion_ancient-20261227-#NXRHLBQPM.dem",
+          "off": 77,
+          "size": 158428
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_fusion_ancient-20261227-#NXRHLBQPM.analysis.json",
+          "off": 158592,
+          "size": 18077
+        },
+        {
+          "type": "replay",
+          "name": "102285.replay.xz",
+          "off": 176715,
+          "size": 71492
+        }
+      ]
+    }
+  ]
+}
