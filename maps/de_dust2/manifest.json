@@ -1,0 +1,35 @@
+{
+  "map": "de_dust2",
+  "updatedAt": "2026-12-31T18:00:00.111Z",
+  "runs": [
+    {
+      "uid": "X0IC324JO",
+      "rid": 103438,
+      "hash": "45b005b1e88ad1a44a59ed3b74533d8ef15fa6b5a948f2302056ce18def3f457",
+      "t": 6846,
+      "sid": "STEAM_0:1:29970948",
+      "at": "2026-12-31T16:01:31.000Z",
+      "zip": "00006846_STEAM_0_1_29970948_20261231-160131.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "de_dust2-20261231-#X0IC324JO.dem",
+          "off": 62,
+          "size": 137833
+        },
+        {
+          "type": "analysis",
+          "name": "de_dust2-20261231-#X0IC324JO.analysis.json",
+          "off": 137967,
+          "size": 36883
+        },
+        {
+          "type": "replay",
+          "name": "103438.replay.xz",
+          "off": 174896,
+          "size": 45044
+        }
+      ]
+    }
+  ]
+}

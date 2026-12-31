@@ -1,7 +1,7 @@
 {
   "category": 6,
   "categoryName": "500 FPS",
-  "updatedAt": "2026-12-28T18:00:00.445Z",
+  "updatedAt": "2026-12-31T18:00:00.111Z",
   "maps": {
     "speedrun_trol": {
       "n": 1,
@@ -206,6 +206,12 @@
       "best": 16027,
       "at": "2026-01-24T10:46:28Z",
       "manifest": "maps/speedrun_solitude/manifest.json"
+    },
+    "de_dust2": {
+      "n": 1,
+      "best": 6846,
+      "at": "2026-12-31T16:01:31.000Z",
+      "manifest": "maps/de_dust2/manifest.json"
     },
     "speedrun_confusion3": {
       "n": 2,
