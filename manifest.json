@@ -1,7 +1,7 @@
 {
   "category": 6,
   "categoryName": "500 FPS",
-  "updatedAt": "2026-12-31T18:00:00.111Z",
+  "updatedAt": "2027-01-01T18:00:00.793Z",
   "maps": {
     "speedrun_trol": {
       "n": 1,
@@ -544,9 +544,9 @@
       "manifest": "maps/speedrun_tr/manifest.json"
     },
     "speedrun_r3x": {
-      "n": 1,
-      "best": 14522,
-      "at": "2025-11-16T13:50:19Z",
+      "n": 2,
+      "best": 12416,
+      "at": "2027-01-01T14:43:58.000Z",
       "manifest": "maps/speedrun_r3x/manifest.json"
     },
     "speedrun_element": {
@@ -958,7 +958,7 @@
       "manifest": "maps/speedrun_bunnyrace_beta2/manifest.json"
     },
     "speedrun_easy_v1": {
-      "n": 5,
+      "n": 6,
       "best": 10164,
       "at": "2026-11-18T19:38:50.000Z",
       "manifest": "maps/speedrun_easy_v1/manifest.json"
